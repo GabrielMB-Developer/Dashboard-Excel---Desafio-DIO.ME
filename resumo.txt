@@ -1,0 +1,12 @@
+Resumo das Métricas e Cálculos
+
+A aba 'Cálculos' contém métricas consolidadas relacionadas a vendas e assinaturas.
+
+Vendas Totais: O volume total registrado é de 7.633 vendas.
+Assinantes EA Play: Existem 98 assinantes vinculados ao serviço EA Play.
+Assinantes Minecraft: O número de assinantes do serviço Minecraft é de 194.
+Total de Inscrições: O somatório geral de inscrições (assinaturas) é de 295.
+
+Gráficos
+
+Há dois gráficos que mostram os dados de status de renovação automática e vendas por plano de assinatura.
